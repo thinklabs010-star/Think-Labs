@@ -19,6 +19,7 @@
                 <li><a href="#">Messages</a></li>
             </ul>
         </nav>
+        <button id="post-button" class="post-button">Post</button>
     </header>
     <div class="main-content">
         <main>
@@ -55,6 +56,20 @@
         </aside>
     </div>
 
+    <div id="composer-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span id="close-modal-button" class="close-button">&times;</span>
+                <h2>Compose new Tweet</h2>
+            </div>
+            <div class="modal-body">
+                <textarea id="tweet-textarea" placeholder="What's happening?"></textarea>
+            </div>
+            <div class="modal-footer">
+                <button id="modal-post-button" class="post-button">Post</button>
+            </div>
+        </div>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>
